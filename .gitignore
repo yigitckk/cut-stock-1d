@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/raw/
+data/realistic/*.local.json
+results/run.log
+results/results_quick.csv
+out/

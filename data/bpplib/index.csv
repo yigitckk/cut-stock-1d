@@ -1,0 +1,76 @@
+name,family,best_lb,best_ub
+Falkenauer_u120_00,Falkenauer U,48,48
+Falkenauer_u120_01,Falkenauer U,49,49
+Falkenauer_u120_02,Falkenauer U,46,46
+Falkenauer_u120_03,Falkenauer U,49,49
+Falkenauer_u120_04,Falkenauer U,50,50
+Falkenauer_t60_00,Falkenauer T,20,20
+Falkenauer_t60_01,Falkenauer T,20,20
+Falkenauer_t60_02,Falkenauer T,20,20
+Falkenauer_t60_03,Falkenauer T,20,20
+Falkenauer_t60_04,Falkenauer T,20,20
+N2C2W2_A,Scholl 1,52,52
+N2C2W2_B,Scholl 1,56,56
+N2C2W2_C,Scholl 1,53,53
+N2C2W2_D,Scholl 1,51,51
+N2C2W2_E,Scholl 1,54,54
+N2W2B2R0,Scholl 2,21,21
+N2W2B2R1,Scholl 2,21,21
+N2W2B2R2,Scholl 2,21,21
+N2W2B2R3,Scholl 2,22,22
+N2W2B2R4,Scholl 2,22,22
+HARD0,Scholl 3 (hard),56,56
+HARD1,Scholl 3 (hard),57,57
+HARD2,Scholl 3 (hard),56,56
+HARD3,Scholl 3 (hard),55,55
+HARD4,Scholl 3 (hard),57,57
+Waescher_TEST0005,Waescher,28,28
+Waescher_TEST0014,Waescher,23,23
+Waescher_TEST0022,Waescher,15,15
+Waescher_TEST0030,Waescher,27,27
+Waescher_TEST0044,Waescher,14,14
+Waescher_TEST0049,Waescher,11,11
+Waescher_TEST0054,Waescher,14,14
+Waescher_TEST0055A,Waescher,15,15
+Waescher_TEST0055B,Waescher,20,20
+Waescher_TEST0058,Waescher,20,20
+Waescher_TEST0065,Waescher,16,16
+Waescher_TEST0068,Waescher,12,12
+Waescher_TEST0075,Waescher,13,13
+Waescher_TEST0082,Waescher,24,24
+Waescher_TEST0084,Waescher,16,16
+Waescher_TEST0095,Waescher,16,16
+Waescher_TEST0097,Waescher,12,12
+Schwerin1_BPP1,Schwerin 1,18,18
+Schwerin1_BPP2,Schwerin 1,18,18
+Schwerin1_BPP3,Schwerin 1,18,18
+Schwerin1_BPP4,Schwerin 1,18,18
+Schwerin1_BPP5,Schwerin 1,18,18
+Hard28_BPP119,Hard28,77,77
+Hard28_BPP13,Hard28,67,67
+Hard28_BPP14,Hard28,62,62
+Hard28_BPP144,Hard28,73,73
+Hard28_BPP175,Hard28,84,84
+Hard28_BPP178,Hard28,80,80
+Hard28_BPP181,Hard28,72,72
+Hard28_BPP195,Hard28,64,64
+Hard28_BPP359,Hard28,76,76
+Hard28_BPP360,Hard28,62,62
+Hard28_BPP40,Hard28,59,59
+Hard28_BPP419,Hard28,80,80
+Hard28_BPP47,Hard28,71,71
+Hard28_BPP485,Hard28,71,71
+Hard28_BPP531,Hard28,83,83
+Hard28_BPP561,Hard28,72,72
+Hard28_BPP60,Hard28,63,63
+Hard28_BPP640,Hard28,74,74
+Hard28_BPP645,Hard28,58,58
+Hard28_BPP709,Hard28,67,67
+Hard28_BPP716,Hard28,76,76
+Hard28_BPP742,Hard28,64,64
+Hard28_BPP766,Hard28,62,62
+Hard28_BPP781,Hard28,71,71
+Hard28_BPP785,Hard28,68,68
+Hard28_BPP814,Hard28,81,81
+Hard28_BPP832,Hard28,60,60
+Hard28_BPP900,Hard28,75,75
